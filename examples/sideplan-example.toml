@@ -1,0 +1,41 @@
+[release]
+title = "Example Release"
+primary_artist = "Example Artist"
+format_label = "12-inch record"
+requirements_basis = "Declared side envelopes for an internal manufacturing-review draft; confirm actual masters and cutting requirements separately."
+
+[[sides]]
+id = "A"
+number = 1
+label = "Side A"
+max_duration = "18:00"
+reserve_seconds = 30
+
+[[sides]]
+id = "B"
+number = 2
+label = "Side B"
+max_duration = "18:00"
+reserve_seconds = 30
+
+[[tracks]]
+id = "opening-signal"
+side_id = "A"
+position = 1
+title = "Opening Signal"
+duration = "09:30"
+notes = "Declared duration only. No source audio is timed by this tool."
+
+[[tracks]]
+id = "inner-machine"
+side_id = "A"
+position = 2
+title = "Inner Machine"
+duration = "08:30"
+
+[[tracks]]
+id = "side-b-motion"
+side_id = "B"
+position = 1
+title = "Side B Motion"
+duration = "18:00"
